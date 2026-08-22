@@ -1,0 +1,5 @@
+{"name":"cpu_usage","value":91.5,"unit":"%"}
+{"name":"memory_usage","value":2048,"unit":"MB"}
+{"name":"request_count","value":150,"unit":"count"}
+{"name":"temperature","value":32,"unit":"C"}
+{"name":"disk_usage","value":77.2,"unit":"%"}

@@ -1,0 +1,3 @@
+cpu_usage,91.5,percent
+memory_usage,2048,mb
+request_count,150,count

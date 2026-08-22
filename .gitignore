@@ -1,0 +1,28 @@
+# Go build and test artifacts
+bin/
+*.test
+*.out
+coverage.*
+*.prof
+*.pprof
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.tfstate
+*.tfstate.*
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Temporary local files
+tmp/
+dist/
